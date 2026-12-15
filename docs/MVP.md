@@ -1,6 +1,6 @@
 # Agreed MVP — TransferLens
 
-**Team:** Rymbaev Eskender (`Heb1ks`) and Gizatov Diar (`diar06kz`)  
+**Team:** Rymbayev Eskendir (`Heb1ks`) and Gizatov Diar (`diar06kz`)  
 **Priority:** Must Have = required; Should Have = if time permits; Won't Have = deferred.
 
 ## MVP objective
