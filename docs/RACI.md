@@ -1,6 +1,6 @@
 # Team Responsibilities and RACI — TransferLens
 
-**Members:** Rymbaev Eskender (`Heb1ks`) and Gizatov Diar (`diar06kz`).  
+**Members:** Rymbayev Eskendir (`Heb1ks`) and Gizatov Diar (`diar06kz`).  
 **Status:** Proposed allocation; confirm together. R = Responsible, A = Accountable, C = Consulted, I = Informed.
 
 | Work package | Eskender | Diar | Evidence |
