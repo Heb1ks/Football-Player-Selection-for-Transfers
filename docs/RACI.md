@@ -3,7 +3,7 @@
 **Members:** Rymbayev Eskendir (`Heb1ks`) and Gizatov Diar (`diar06kz`).  
 **Status:** Proposed allocation; confirm together. R = Responsible, A = Accountable, C = Consulted, I = Informed.
 
-| Work package | Eskender | Diar | Evidence |
+| Work package | Eskendir | Diar | Evidence |
 |---|---|---|---|
 | Charter, problem, stakeholders and scope | C | A/R | Reviewed CHARTER.md |
 | MVP and acceptance criteria | C | A/R | MVP.md and review |
@@ -18,7 +18,7 @@
 ## Contribution log — fill with actual work only
 | Date | Student | Issue / PR / commit | Actual change | Verification / reviewer |
 |---|---|---|---|---|
-| To be recorded | Eskender | Pending | Do not invent | Pending |
+| To be recorded | Eskendir | Pending | Do not invent | Pending |
 | To be recorded | Diar | Pending | Do not invent | Pending |
 
 ## Handoff rule
