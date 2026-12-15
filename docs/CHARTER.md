@@ -2,7 +2,7 @@
 
 **Project:** Development of an Intelligent System for Football Player Selection for Transfers Using Machine Learning  
 **Product:** TransferLens | **Team:** SE-2421  
-**Members:** Rymbaev Eskender (`Heb1ks`); Gizatov Diar (`diar06kz`)  
+**Members:** Rymbayev Eskendir (`Heb1ks`); Gizatov Diar (`diar06kz`)  
 **Supervisor recorded in existing metadata:** Kozhakhmet Zhaksylyk  
 **Competition track:** Track B — Engineering Governance & Zero-Defect Challenge
 
@@ -15,7 +15,7 @@ Football recruitment teams compare players across leagues, positions, ages and c
 | Stakeholder | Interest / responsibility | Influence | Engagement |
 |---|---|---:|---|
 | Supervisor / instructor | Checks academic scope, CLO1/CLO3 evidence and research integrity | High | Review charter, MVP, repository and demo; record actual feedback |
-| Rymbaev Eskender (`Heb1ks`) | Application, integration, repository governance and demo (proposed) | High | Issues, commits, PRs and peer review |
+| Rymbayev Eskendir (`Heb1ks`) | Application, integration, repository governance and demo (proposed) | High | Issues, commits, PRs and peer review |
 | Gizatov Diar (`diar06kz`) | Data checks, research evidence, evaluation and report review (proposed) | High | Issues, commits, PRs and peer review |
 | Scouts / recruitment analysts | Intended users; need interpretable candidate evidence | Medium | 3–5 consent-based discussions; pending |
 | Researchers / data providers | Data provenance, definitions, coverage and reuse terms | Medium | Cite sources and preserve provenance |
